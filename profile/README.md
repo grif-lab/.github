@@ -14,6 +14,10 @@ We are based at the [University of Bristol](https://www.bristol.ac.uk/chemistry/
 
 #### news
 
+- 🚨 2026-09-14 Welcome to our new PhD student, Aviva Opsomer.  Aviva will be working with UKESM.
+
+- 🍾 2026-09-04 Liszka McKay has finished her project. Congratulations!
+
 - 🚨 2026-05-26 Welcome to our new PDRA, Rayne Holland, who will work on the DeTOX project.
 
 - 🎆 2026-05-25 Welcome also to the group to Liszka McKay, working on VOC oxidation.
